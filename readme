@@ -1,0 +1,5 @@
+Nice — here’s a clear, practical walkthrough for building a News App using APIs: what to build, architecture, tech choices, key features, and ready-to-use code snippets so you can start fast.
+
+1. What the app does (high level)
+
+A News App fetches news articles from one or more external news APIs, displays them in a user-friendly feed, supports searching/filtering by category/source/date, and optionally saves favorites, shows article details, and sends notifications for breaking news.
